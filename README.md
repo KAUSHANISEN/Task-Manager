@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # TaskFlow - Task Management System (Frontend)
 
 A complete React frontend for the MERN Task Management System, built with **React**, **React Router**, and **Tailwind CSS**. All data is persisted in **localStorage**—no backend required.
@@ -48,4 +48,4 @@ A complete React frontend for the MERN Task Management System, built with **Reac
 =======
 # Task-Manager
 This project is the frontend implementation of a Task Management System built using React. The application provides an intuitive and responsive user interface for managing projects and tasks efficiently. It focuses on seamless navigation, clean component architecture, and a modern UI design. 
->>>>>>> 98167841569efca7dd256eb829871d7be7e1c0da
+
